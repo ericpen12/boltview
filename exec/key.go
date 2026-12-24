@@ -13,7 +13,6 @@ const (
 type key struct {
 	base
 	bucket string
-	filter []string
 	keys   []string
 }
 
@@ -43,7 +42,6 @@ func (k *key) parse(args []string) error {
 		return errors.New("params is invalid")
 	}
 	k.bucket = args[1]
-	k.filter = args[2:]
 	return nil
 }
 

@@ -9,7 +9,6 @@ const (
 
 type buckets struct {
 	base
-	filter  []string
 	buckets []string
 }
 
@@ -31,15 +30,6 @@ func (b *buckets) exec() error {
 		return err
 	}
 	b.buckets = buckets
-	return nil
-}
-
-func (b *buckets) parse(args []string) error {
-	if len(b.params) <= 1 {
-		return nil
-	}
-	b.params = args
-	b.filter = b.params[1:]
 	return nil
 }
 

@@ -12,8 +12,6 @@ const (
 	exportPriority
 
 	exportOpt = "-e"
-	regexOpt  = "-r"
-	filterOpt = "-f"
 
 	cmdGet         = "get"
 	descriptionGet = "get the specific value via key"

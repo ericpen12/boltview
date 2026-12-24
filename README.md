@@ -1,13 +1,11 @@
 # boltview
-some descriptions here
-
 * [Getting started](#Getting started)
     * [install](#install)
 
 ## Getting started
 ### install
 ```
-go get install github.com/quzhen12/boltview
+go get github.com/quzhen12/boltview
 ```
 
 ### connect boltDB

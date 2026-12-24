@@ -5,10 +5,6 @@ import (
 	"github.com/spf13/cobra"
 )
 
-func init() {
-	rootCmd.AddCommand(versionCmd)
-}
-
 var dbCmd = &cobra.Command{
 	Use:   "d",
 	Short: "Use specific DB file",
